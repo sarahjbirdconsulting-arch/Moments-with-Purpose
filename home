@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Moments with Purpose — Art Classes & Recreation Therapy</title>
+  <meta name="description" content="Moments with Purpose provides trauma-informed art classes, corporate employee engagement art workshops, and one-on-one recreation therapy. Sessions include supplies and are led by Sarah Bird." />
+  <link rel="icon" href="favicon.ico" />
+  <style>
+    :root{
+      --accent:#7c57c9;
+      --muted:#777;
+      --bg:#fff;
+      --surface:#f8f7fb;
+      --max-width:1100px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#111;line-height:1.45}
+    .container{max-width:var(--max-width);margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:8px;background:linear-gradient(135deg,#f6eefe, #e9ddff);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent)}
+    nav a{margin-left:16px;color:var(--muted);text-decoration:none;font-weight:600}
+    nav a:focus, nav a:hover{color:var(--accent)}
+    .hero{display:grid;grid-template-columns:1fr;gap:18px;align-items:center;padding:28px 0}
+    .hero .eyebrow{color:var(--accent);font-weight:700}
+    .hero h1{margin:0;font-size:clamp(1.6rem,3vw,2.4rem)}
+    .lead{color:var(--muted);margin-top:6px}
+    .cta-row{display:flex;gap:12px;margin-top:18px;flex-wrap:wrap}
+    .btn{background:var(--accent);color:#fff;padding:12px 18px;border-radius:10px;border:0;font-weight:700;cursor:pointer}
+    .btn.alt{background:transparent;color:var(--accent);border:2px solid var(--accent)}
+    .card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:22px}
+    .card{background:var(--surface);padding:18px;border-radius:12px}
+    .services{display:grid;grid-template-columns:1fr 320px;gap:22px;margin-top:28px}
+    .service-list h2{margin-top:0}
+    .price-pill{background:#fff;border-radius:10px;padding:10px 12px;display:inline-block;font-weight:700;color:var(--accent);box-shadow:0 4px 18px rgba(0,0,0,0.06)}
+    .faq{margin-top:28px}
+    footer{margin-top:36px;padding-top:18px;border-top:1px solid #eee;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
+    form{display:grid;gap:10px}
+    input,textarea,select{padding:10px;border-radius:8px;border:1px solid #ddd}
+    label{font-size:0.9rem}
+    .meta{font-size:0.9rem;color:var(--muted)}
+    .testimonial{background:#fff;padding:14px;border-radius:10px;box-shadow:0 4px 20px rgba(0,0,0,0.03)}
+    .sr-only{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}
+    @media(min-width:900px){
+      .hero{grid-template-columns:1fr 420px}
+    }
+  </style>
+
+  <!-- Structured data for SEO - edit phone/address/url as needed -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"LocalBusiness",
+    "name":"Moments with Purpose",
+    "url":"https://yourdomain.com",
+    "logo":"https://yourdomain.com/logo.png",
+    "telephone":"YOUR_PHONE",
+    "priceRange":"$350",
+    "description":"Trauma-informed art classes and recreation therapy for survivors and corporate teams. Sessions include supplies and instruction.",
+    "address":{
+      "@type":"PostalAddress",
+      "streetAddress":"YOUR_ADDRESS",
+      "addressLocality":"City",
+      "addressRegion":"State",
+      "postalCode":"ZIP",
+      "addressCountry":"US"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div class="container" id="top">
+    <header>
+      <div class="brand" aria-label="Moments with Purpose">
+        <div class="logo" aria-hidden="true">MwP</div>
+        <div>
+          <div style="font-weight:800">Moments with Purpose</div>
+          <div class="meta">Trauma-informed art & recreation therapy</div>
+        </div>
+      </div>
+      <nav aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#book">Book</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-heading">
+        <div>
+          <div class="eyebrow">Art that supports healing</div>
+          <h1 id="hero-heading">Moment-based, trauma-informed art classes & therapy</h1>
+          <p class="lead">I provide creative, compassionate art experiences for survivors of abuse and trafficking, team-building workshops for businesses, and one-on-one recreation therapy to keep clients engaged through all stages of life.</p>
+
+          <div class="cta-row">
+            <a class="btn" href="#book">Book a session — $350</a>
+            <a class="btn alt" href="#services">See services</a>
+          </div>
+
+          <div class="card-grid" aria-hidden="false">
+            <div class="card">
+              <strong>Group Workshops — Survivors</strong>
+              <div class="meta" style="margin-top:8px">Trauma-informed, supportive art classes tailored to survivors. Safe materials and optional anonymity.</div>
+            </div>
+            <div class="card">
+              <strong>Corporate Art Sessions</strong>
+              <div class="meta" style="margin-top:8px">Employee engagement workshops focused on morale and connection — remote or in-person.</div>
+            </div>
+            <div class="card">
+              <strong>One-on-one Recreation Therapy</strong>
+              <div class="meta" style="margin-top:8px">Individual sessions focused on wellness, creativity, and engagement at every life stage.</div>
+            </div>
+          </div>
+        </div>
+
+        <aside aria-label="Quick facts" style="padding:16px;background:linear-gradient(180deg,#fff,#fbf8ff);border-radius:12px;">
+          <div style="font-weight:800">Quick facts</div>
+          <p class="meta" style="margin:6px 0">Price: <span class="price-pill">$350 per session</span></p>
+          <p class="meta" style="margin:6px 0">Includes supplies for up to 10 participants</p>
+          <p class="meta" style="margin:6px 0">Length: typically 1–2 hours</p>
+          <p class="meta" style="margin:6px 0">Location: in-person or corporate sites / remote options available</p>
+        </aside>
+      </section>
+
+      <section id="services" class="services" aria-labelledby="services-heading">
+        <div class="service-list">
+          <h2 id="services-heading">Services</h2>
+
+          <article style="margin-top:12px">
+            <h3>Survivor Art Workshops</h3>
+            <p class="meta">Trauma-informed curriculum, privacy-respecting facilitation, and adaptable activities focused on expression, safety, and community. Group size varies; price listed below covers up to 10 participants.</p>
+          </article>
+
+          <article style="margin-top:12px">
+            <h3>Corporate Employee Engagement</h3>
+            <p class="meta">Tailored workshops to boost morale and connection, suitable for small teams or large departments. Formats: creative icebreakers, collaborative canvases, or themed sessions that tie to company values.</p>
+          </article>
+
+          <article style="margin-top:12px">
+            <h3>One-on-One Recreation Therapy</h3>
+            <p class="meta">Individualized sessions to maintain participation and wellbeing through life transitions. Activities are adapted to abilities and interests.</p>
+          </article>
+
+          <div class="faq" aria-hidden="false" style="margin-top:18px">
+            <h3>FAQ</h3>
+            <p><strong>What does $350 cover?</strong> One session (1–2 hours), instruction, and supplies for up to 10 people. Travel fees may apply for distant locations.</p>
+            <p><strong>Can you work with larger groups?</strong> Yes — contact for pricing on groups larger than 10.</p>
+            <p><strong>Are sessions trauma-informed?</strong> Yes — all survivor workshops are conducted using trauma-informed practices to prioritize safety and consent.</p>
+          </div>
+        </div>
+
+        <aside style="padding:18px;border-radius:12px;background:#fff">
+          <h3>Testimonials</h3>
+          <div style="display:grid;gap:12px;margin-top:8px">
+            <div class="testimonial"><strong>"Warm, safe, and transformative." — Community Center Partner</strong></div>
+            <div class="testimonial"><strong>"Fantastic for our team retreat — everyone loved it." — HR Manager</strong></div>
+          </div>
+
+          <div style="margin-top:18px">
+            <h4>Materials & safety</h4>
+            <p class="meta">I bring non-toxic, accessible materials and can adapt based on participant needs and facility constraints.</p>
+          </div>
+        </aside>
+      </section>
+
+      <section id="pricing" style="margin-top:28px" aria-labelledby="pricing-heading">
+        <h2 id="pricing-heading">Pricing & booking</h2>
+        <p class="meta">Standard session: <span class="price-pill">$350</span> — includes instruction and supplies for up to 10 participants. Sessions typically run between 1 and 2 hours. For groups larger than 10, multi-session programs, or corporate pricing, please contact for a custom quote.</p>
+
+        <div style="display:flex;gap:12px;margin-top:12px;flex-wrap:wrap">
+          <a class="btn" href="#book">Book a session</a>
+          <a class="btn alt" href="#contact">Request a quote</a>
+        </div>
+      </section>
+
+      <section id="book" style="margin-top:28px" aria-labelledby="book-heading">
+        <h2 id="book-heading">Book a session</h2>
+        <p class="meta">Use the form below to request availability. I'll respond within 48 hours. (If you need a different response time, update this copy.)</p>
+
+        <!-- Replace action with your Formspree url or backend endpoint -->
+        <form id="bookingForm" action="https://formspree.io/f/EMAIL_FOR_FORMSPREE" method="POST" aria-label="Booking form">
+          <label for="name">Your name</label>
+          <input id="name" name="name" required />
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" />
+
+          <label for="service">Service interested in</label>
+          <select id="service" name="service" required>
+            <option>Survivor Art Workshop</option>
+            <option>Corporate Employee Engagement</option>
+            <option>One-on-one Recreation Therapy</option>
+            <option>Custom / other</option>
+          </select>
+
+          <label for="date">Preferred dates / notes</label>
+          <input id="date" name="date" placeholder="Preferred dates, number of participants, location, accessibility needs" />
+
+          <input type="hidden" name="_subject" value="Booking request — Moments with Purpose" />
+          <button class="btn" type="submit">Send booking request</button>
+        </form>
+      </section>
+
+      <section id="contact" style="margin-top:28px" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Contact</h2>
+        <p class="meta">Email: <a href="mailto:you@yourdomain.com">you@yourdomain.com</a> &nbsp; | &nbsp; Phone: YOUR_PHONE</p>
+        <address class="meta">Moments with Purpose, YOUR_ADDRESS</address>
+      </section>
+    </main>
+
+    <footer>
+      <div>
+        <strong>Moments with Purpose</strong><br/>
+        <span class="meta">Trauma-informed art & recreation therapy</span>
+      </div>
+      <div style="text-align:right">
+        <div class="meta">Follow</div>
+        <div style="margin-top:6px">
+          <a class="meta" href="#" style="margin-right:10px">Instagram</a>
+          <a class="meta" href="#">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Simple form validation + friendly UX
+    (function(){
+      const form = document.getElementById('bookingForm');
+      form.addEventListener('submit', function(e){
+        const email = form.email.value.trim();
+        if(!email || !/.+@.+\..+/.test(email)){
+          e.preventDefault();
+          alert('Please provide a valid email address so I can reply.');
+          form.email.focus();
+          return;
+        }
+        // If using Formspree, it will accept the submission.
+        // If you prefer to directly open email client, uncomment below and comment e.preventDefault code above:
+        // e.preventDefault();
+        // window.location.href = `mailto:you@yourdomain.com?subject=Booking%20request&body=${encodeURIComponent(JSON.stringify({name:form.name.value,email:form.email.value,service:form.service.value,notes:form.date.value}, null, 2))}`;
+      });
+    })();
+  </script>
+</body>
+</html>
